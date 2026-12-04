@@ -1,0 +1,26 @@
+tmp:openai-sdk:jar:1
+\- com.openai:openai-java:jar:4.117.0:compile
+   +- com.openai:openai-java-client-okhttp:jar:4.117.0:compile
+   |  +- com.openai:openai-java-core:jar:4.117.0:compile
+   |  |  +- com.fasterxml.jackson.core:jackson-core:jar:2.18.9:compile
+   |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.18.9:compile
+   |  |  +- com.google.errorprone:error_prone_annotations:jar:2.33.0:compile
+   |  |  +- io.swagger.core.v3:swagger-annotations:jar:2.2.31:compile
+   |  |  +- org.jetbrains.kotlin:kotlin-reflect:jar:1.8.20:runtime
+   |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.18.9:compile
+   |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.18.9:runtime
+   |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.18.9:runtime
+   |  |  +- com.fasterxml.jackson.module:jackson-module-kotlin:jar:2.18.9:runtime
+   |  |  +- com.github.victools:jsonschema-generator:jar:4.38.0:runtime
+   |  |  |  +- com.fasterxml:classmate:jar:1.7.0:runtime
+   |  |  |  \- org.slf4j:slf4j-api:jar:2.0.16:runtime
+   |  |  +- com.github.victools:jsonschema-module-jackson:jar:4.38.0:runtime
+   |  |  \- com.github.victools:jsonschema-module-swagger-2:jar:4.38.0:runtime
+   |  \- com.squareup.okhttp3:okhttp:jar:4.12.0:compile
+   |     \- com.squareup.okio:okio:jar:3.6.0:compile
+   |        \- com.squareup.okio:okio-jvm:jar:3.6.0:compile
+   \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.8.0:compile
+      +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.8.0:compile
+      |  +- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.8.0:compile
+      |  \- org.jetbrains:annotations:jar:13.0:compile
+      \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.8.0:compile

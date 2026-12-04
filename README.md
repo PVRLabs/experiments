@@ -36,6 +36,11 @@ We keep tuning effort comparable across implementations and avoid fine-grained, 
 
 ## Experiments
 
+- [LangChain4j with CoilBase, without Spring](java/coilbase/langchain4j-recipe/) · December 2026
+
+  A Jex application and five tests for chat, a typed record, and one tool call against a stand-in model. Includes
+  dependency trees for the application, `langchain4j-open-ai`, and the official OpenAI Java SDK.
+
 - [Sequential CoilBase migration skills on Spring PetClinic](java/coilbase/petclinic-combined/) · November 2026
 
   Two migration skills run in sequence from pinned upstream source. Includes both patches, packaged H2 checks, and reproduction commands.
