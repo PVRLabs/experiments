@@ -12,9 +12,13 @@ import dev.langchain4j.service.UserMessage;
  */
 public final class SupportReplyService {
     private final Assistant assistant;
+    private final Calculator calculator;
 
     public SupportReplyService(ChatModel model, Arithmetic arithmetic) {
         this.assistant = AiServices.builder(Assistant.class)
+                .chatModel(model)
+                .build();
+        this.calculator = AiServices.builder(Calculator.class)
                 .chatModel(model)
                 .tools(arithmetic)
                 .build();
@@ -29,7 +33,7 @@ public final class SupportReplyService {
     }
 
     public String calculate(String request) {
-        return assistant.calculate(request);
+        return calculator.calculate(request);
     }
 
     /** Declared next to the service and implemented by {@link AiServices}. */
@@ -38,7 +42,10 @@ public final class SupportReplyService {
 
         @UserMessage("Summarize these notes as JSON with title and itemCount: {{it}}")
         Summary summarize(String notes);
+    }
 
+    public interface Calculator {
+        @UserMessage("Use the add tool to answer this addition request: {{it}}")
         String calculate(String request);
     }
 

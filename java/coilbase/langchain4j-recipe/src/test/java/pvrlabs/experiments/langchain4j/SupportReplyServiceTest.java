@@ -50,7 +50,7 @@ class SupportReplyServiceTest {
         return new SupportReplyService(model, new SupportReplyService.Arithmetic());
     }
 
-    private static ChatModel fixed(String text) {
+    static ChatModel fixed(String text) {
         return new ChatModel() {
             @Override
             public ChatResponse chat(ChatRequest request) {
@@ -64,7 +64,7 @@ class SupportReplyServiceTest {
     }
 
     /** First call requests {@code add}; the second call answers after the tool result is present. */
-    private static final class ToolThenAnswer implements ChatModel {
+    static final class ToolThenAnswer implements ChatModel {
         String toolResultText;
 
         @Override

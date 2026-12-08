@@ -3,8 +3,8 @@
   <groupId>xyz.pvrlabs.experiments</groupId>
   <artifactId>langchain4j-recipe</artifactId>
   <version>0.0.1</version>
-  <name>LangChain4j recipe spike</name>
-  <description>Local mocked ChatModel checks for a CoilBase LangChain4j recipe. Not a CoilBase module.</description>
+  <name>CoilBase LangChain4j recipe</name>
+  <description>Runnable LangChain4j example using CoilBase and Avaje Jex.</description>
   <properties>
     <maven.compiler.release>21</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -34,6 +34,11 @@
       <version>${langchain4j.version}</version>
     </dependency>
     <dependency>
+      <groupId>dev.langchain4j</groupId>
+      <artifactId>langchain4j-open-ai</artifactId>
+      <version>${langchain4j.version}</version>
+    </dependency>
+    <dependency>
       <groupId>xyz.pvrlabs</groupId>
       <artifactId>coilbase-jex</artifactId>
       <version>0.1.0</version>
@@ -46,6 +51,14 @@
   </dependencies>
   <build>
     <plugins>
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>exec-maven-plugin</artifactId>
+        <version>3.6.4</version>
+        <configuration>
+          <mainClass>pvrlabs.experiments.langchain4j.SupportApplication</mainClass>
+        </configuration>
+      </plugin>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
