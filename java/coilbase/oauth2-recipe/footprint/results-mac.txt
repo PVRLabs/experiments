@@ -1,0 +1,20 @@
+# Linux 6.8.0-149-generic x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+MemTotal:         467292 kB
+MemAvailable:     326372 kB
+SwapTotal:             0 kB
+openjdk version "27" 2026-09-15
+OpenJDK Runtime Environment (build 27+35-2325)
+OpenJDK 64-Bit Server VM (build 27+35-2325, mixed mode, sharing)
+# App JVM options: -Xlog:gc (collector selection logged, otherwise JVM defaults)
+# JVM environment overrides:
+# Dependencies: avaje-applog-1.2.jar avaje-jex-3.6.jar avaje-jex-static-content-3.6.jar coilbase-core-0.1.0.jar coilbase-jex-0.1.0.jar geantyref-2.0.1.jar jackson-annotations-2.22.jar jackson-core-2.22.4.jar jackson-databind-2.22.4.jar jackson-datatype-jsr310-2.22.4.jar jdbi3-core-3.55.0.jar nimbus-jose-jwt-10.11.1.jar slf4j-api-2.0.17.jar
+mode,run,rss_kib,guest_available_kib
+baseline,1,77376,232940
+# [0.005s][info][gc] Using G1
+jwt,1,80520,228552
+# [0.005s][info][gc] Using G1
+jwt,2,87364,223108
+# [0.007s][info][gc] Using G1
+baseline,2,73504,237588
+# [0.006s][info][gc] Using G1
