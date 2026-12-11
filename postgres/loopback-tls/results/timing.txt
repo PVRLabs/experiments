@@ -1,0 +1,4 @@
+disable rounds (us/query, ms/connect): [(33.189, 8.631), (33.347, 8.57), (33.301, 8.625), (33.133, 8.644), (33.256, 8.581)]
+disable medians (us/query, ms/connect): [33.256, 8.625]
+require rounds (us/query, ms/connect): [(49.521, 11.176), (49.559, 11.193), (49.698, 11.113), (49.434, 11.171), (49.721, 11.114)]
+require medians (us/query, ms/connect): [49.559, 11.171]
