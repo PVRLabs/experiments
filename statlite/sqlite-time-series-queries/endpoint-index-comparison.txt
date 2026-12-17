@@ -1,0 +1,25 @@
+Read-only diagnostic, SQLite 3.54.1 modernc.org/sqlite v1.62.0
+SELECT count(*) FROM polls WHERE target_id = ? AND started_at >= ? AND started_at <= ?
+bindings: 4 2026-05-11T16:55:45 2026-08-09T16:55:45
+candidates: 259200
+
+SELECT id, started_at FROM polls INDEXED BY idx_polls_target_started_at WHERE target_id = ? AND app_run_id IS ? AND started_at >= ? AND started_at <= ? ORDER BY started_at, id LIMIT 1
+bindings: [4 55 2026-05-11T16:55:45 2026-08-09T16:55:45]
+SEARCH polls USING INDEX idx_polls_target_started_at (target_id=? AND started_at>? AND started_at<?)
+result: no rows
+
+SELECT app_run_id FROM polls INDEXED BY idx_polls_target_started_at WHERE target_id = ? AND app_run_id > ? ORDER BY app_run_id LIMIT 1
+bindings: [4 63]
+SEARCH polls USING INDEX idx_polls_target_started_at (target_id=?)
+USE TEMP B-TREE FOR ORDER BY
+next run: 64
+
+SELECT id, started_at FROM polls INDEXED BY idx_polls_target_run_started_at WHERE target_id = ? AND app_run_id IS ? AND started_at >= ? AND started_at <= ? ORDER BY started_at, id LIMIT 1
+bindings: [4 55 2026-05-11T16:55:45 2026-08-09T16:55:45]
+SEARCH polls USING COVERING INDEX idx_polls_target_run_started_at (target_id=? AND app_run_id=? AND started_at>? AND started_at<?)
+result: no rows
+
+SELECT app_run_id FROM polls INDEXED BY idx_polls_target_run_started_at WHERE target_id = ? AND app_run_id > ? ORDER BY app_run_id LIMIT 1
+bindings: [4 63]
+SEARCH polls USING COVERING INDEX idx_polls_target_run_started_at (target_id=? AND app_run_id>?)
+next run: 64

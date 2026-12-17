@@ -1,0 +1,19 @@
+SQLite 3.54.1 modernc.org/sqlite v1.62.0
+
+SELECT p.id, p.started_at, p.app_run_id
+FROM polls p JOIN targets t ON t.id = p.target_id
+WHERE t.name = ? AND p.started_at >= ? AND p.started_at <= ?
+ORDER BY p.started_at ASC, p.id ASC
+bindings: [statlite-primary 2026-05-11T16:55:45 2026-08-09T16:55:45]
+SEARCH t USING COVERING INDEX sqlite_autoindex_targets_1 (name=?)
+SEARCH p USING INDEX idx_polls_target_started_at (target_id=? AND started_at>? AND started_at<?)
+
+SELECT id, started_at FROM polls INDEXED BY idx_polls_target_run_started_at WHERE target_id = ? AND app_run_id IS ? AND started_at >= ? AND started_at <= ? ORDER BY started_at, id LIMIT 1
+bindings: [4 63 2026-05-11T16:55:45 2026-08-09T16:55:45]
+SEARCH polls USING COVERING INDEX idx_polls_target_run_started_at (target_id=? AND app_run_id=? AND started_at>? AND started_at<?)
+first: 1813553 2026-05-11T16:56:00Z
+
+SELECT id, started_at FROM polls INDEXED BY idx_polls_target_run_started_at WHERE target_id = ? AND app_run_id IS ? AND started_at >= ? AND started_at < ? ORDER BY started_at DESC, id DESC LIMIT 1
+bindings: [4 63 2026-05-11T16:56:00Z 2026-05-11T18:00:00]
+SEARCH polls USING COVERING INDEX idx_polls_target_run_started_at (target_id=? AND app_run_id=? AND started_at>? AND started_at<?)
+last: 1813680 2026-05-11T17:59:30Z

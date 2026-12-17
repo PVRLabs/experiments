@@ -1,0 +1,62 @@
+{
+  "baseline_settled": {
+    "samples_ms": [
+      472.663589,
+      453.135986,
+      444.4987,
+      449.528492,
+      444.798648,
+      571.59319,
+      525.093754,
+      508.312993,
+      503.462509,
+      575.375683,
+      552.536554
+    ],
+    "cpu_ms_per_query": 494.292454,
+    "points": 361,
+    "sha256": "cfc3cfd712d1e1feb4de4bb593950b19da45ebe406684bc4dddf9850e4f2dba5"
+  },
+  "baseline_cold": {
+    "samples_ms": [
+      847.393948,
+      880.736168,
+      866.205035,
+      795.014468,
+      816.022039
+    ],
+    "cpu_ms_per_query": 752.8056,
+    "points": 361,
+    "sha256": "cfc3cfd712d1e1feb4de4bb593950b19da45ebe406684bc4dddf9850e4f2dba5"
+  },
+  "candidate_settled": {
+    "samples_ms": [
+      64.460388,
+      61.785896,
+      59.145946,
+      55.311529,
+      58.061884,
+      57.534634,
+      58.473472,
+      60.382002,
+      57.246638,
+      57.523227,
+      55.969578
+    ],
+    "cpu_ms_per_query": 57.960636,
+    "points": 361,
+    "sha256": "cfc3cfd712d1e1feb4de4bb593950b19da45ebe406684bc4dddf9850e4f2dba5"
+  },
+  "candidate_cold": {
+    "samples_ms": [
+      261.232674,
+      237.210378,
+      254.326748,
+      250.439178,
+      244.952545
+    ],
+    "cpu_ms_per_query": 193.6252,
+    "points": 361,
+    "sha256": "cfc3cfd712d1e1feb4de4bb593950b19da45ebe406684bc4dddf9850e4f2dba5"
+  }
+}
