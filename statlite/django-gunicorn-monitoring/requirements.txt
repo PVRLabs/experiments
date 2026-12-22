@@ -1,0 +1,7 @@
+asgiref==3.13.0
+Django==5.2.8
+django-prometheus==2.4.1
+prometheus_client==0.23.1
+sqlparse==0.6.1
+gunicorn==23.0.0
+packaging==25.0

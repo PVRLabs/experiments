@@ -1,0 +1,13 @@
+vmType: vz
+arch: x86_64
+cpus: 1
+memory: 512MiB
+disk: 8GiB
+plain: true
+images:
+  - location: https://cloud.debian.org/images/cloud/trixie/20261217-2695/debian-13-genericcloud-amd64-20261217-2695.qcow2
+    arch: x86_64
+    digest: sha512:95353a3ba8480eb3560ccbb6cff82738d9d0fb066cc30fff9ce8d6978468f8cb82d5b935b8f150d3f481f33dba62be6b2236e7a79111e33569762269867a2e42
+containerd:
+  system: false
+  user: false

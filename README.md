@@ -36,6 +36,10 @@ We keep tuning effort comparable across implementations and avoid fine-grained, 
 
 ## Experiments
 
+- [Monitoring Django and Gunicorn on a 512 MiB VM](statlite/django-gunicorn-monitoring/) - December 2026
+
+  Six runs measure instrumentation and StatLite overhead. A live demonstration covers latency, errors, worker replacement and scrape failure.
+
 - [LangChain4j with CoilBase, without Spring](java/coilbase/langchain4j-recipe/) · December 2026
 
   A Jex application and five tests for chat, a typed record, and one tool call against a stand-in model. Includes

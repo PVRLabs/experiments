@@ -1,0 +1,11 @@
+server:
+  listen: 127.0.0.1:9090
+storage:
+  sqlite_path: history.sqlite
+polling:
+  interval: 30s
+targets:
+  - name: django
+    type: django
+    url: http://127.0.0.1:8001/metrics
+    django_metrics_mode: separate
