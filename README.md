@@ -36,6 +36,8 @@ We keep tuning effort comparable across implementations and avoid fine-grained, 
 
 ## Experiments
 
+- [CoilBase authentication memory usage](java/coilbase/pac4j-resource-usage/) - December 2026
+
 - [Monitoring Django and Gunicorn on a 512 MiB VM](statlite/django-gunicorn-monitoring/) - December 2026
 
   Six runs measure instrumentation and StatLite overhead. A live demonstration covers latency, errors, worker replacement and scrape failure.
