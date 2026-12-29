@@ -17,7 +17,7 @@ guest each round. Images were Alpine 3.25.1 cloudinit r0, Debian 13.8
 (genericcloud build 20261217-2695) and Ubuntu 26.10 (server build 20261203).
 We rebooted between runs and started with fresh application and monitoring data.
 
-Market Replay Portfolio used CoilBase Core and Jex 0.4.0, Temurin 27+35
+Market Replay Portfolio used CoilBase 0.4.0, Temurin 27+35
 (G1, 16 MiB initial and 80 MiB maximum heap), a four-connection Hikari pool,
 PostgreSQL 19.0 and StatLite 0.11.2. PostgreSQL allowed five connections
 including one reserved for a superuser. Shared buffers and maintenance work
