@@ -1,0 +1,9 @@
+pair,order,variant,startup_ms,idle_rss_kib,executable_bytes
+1,1,original,40.26,9584,7559584
+1,2,instrumented,16.13,9624,7612832
+2,1,instrumented,17.65,9596,7612832
+2,2,original,16.29,9576,7559584
+3,1,original,13.86,9608,7559584
+3,2,instrumented,15.82,9640,7612832
+4,1,instrumented,174.66,9648,7612832
+4,2,original,16.06,9656,7559584

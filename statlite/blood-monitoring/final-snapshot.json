@@ -1,0 +1,15 @@
+{
+  "schema": "statlite-metrics/v1",
+  "status": "UP",
+  "started_at": "2026-12-30T22:55:37.188654699Z",
+  "metrics": {
+    "runtime_heap_used_bytes": 13733888,
+    "process_cpu_usage": 0.01391683282127037,
+    "requests_total": 212,
+    "responses_404_total": 20,
+    "responses_4xx_total": 32,
+    "responses_5xx_total": 0,
+    "request_duration_seconds_total": 0.871383481,
+    "uptime_seconds": 68
+  }
+}

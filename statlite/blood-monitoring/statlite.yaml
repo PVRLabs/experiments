@@ -1,0 +1,10 @@
+server:
+  listen: "127.0.0.1:19090"
+storage:
+  sqlite_path: "./statlite.sqlite"
+polling:
+  interval: "5s"
+targets:
+  - name: "Blood Todo"
+    type: statlite-metrics
+    url: http://127.0.0.1:8545/statlite/metrics

@@ -36,6 +36,10 @@ We keep tuning effort comparable across implementations and avoid fine-grained, 
 
 ## Experiments
 
+- [Monitoring a full-stack Blood Web application with StatLite](statlite/blood-monitoring/) - December 2026
+
+  A SQLite-backed Todo server reports HTTP traffic, latency, process memory and CPU through a small JSON endpoint. Includes a restart check and four paired launches.
+
 - [Alpine, Debian and Ubuntu on a 512 MiB VM](linux/os-comparison-512m/) - December 2026
 
 - [CoilBase authentication memory usage](java/coilbase/pac4j-resource-usage/) - December 2026
